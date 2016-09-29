@@ -15,3 +15,6 @@ A application on the Android device, Ionic framework has been used. It has login
 
 # Screen shot:
 https://github.com/wangchen2317199/Lab-5/tree/master/Screenshots
+![LoginPage](https://github.com/wangchen2317199/Lab-5/blob/master/Screenshots/LoginPage.png)
+![RegisterPage](https://github.com/wangchen2317199/Lab-5/blob/master/Screenshots/RegisterPage.png)
+![MainPage](https://github.com/wangchen2317199/Lab-5/blob/master/Screenshots/MainPage.png)
