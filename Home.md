@@ -10,8 +10,8 @@ Welcome to the Lab-5 wiki!
 # Questions:
 None.
 
-Brief description about your implement:
+# Brief description about your implement:
 A application on the Android device, Ionic framework has been used. It has login and register page, gateway and flickr API has been used, the application will display the new pictures that be posted to the flickr and the gateway API will extract the topic about the picture to the user.
 
-Screen shot:
-https://github.com/wangchen2317199/Lab4/tree/master/Screenshots
+# Screen shot:
+https://github.com/wangchen2317199/Lab-5/tree/master/Screenshots
